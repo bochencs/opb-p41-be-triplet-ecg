@@ -1,0 +1,1 @@
+{"valid": true, "level": null, "milestone": null, "score": null, "parts": {}, "records_version": "", "message": "format ok, not scored (answer key not available here): alpha_zz_2P=37.95698, alpha_xx_2P=39.57063, alpha0_3S=1175.1081, alpha0_2P_w0.1=57.53326"}

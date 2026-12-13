@@ -1,0 +1,13 @@
+{
+  "alpha_zz_2P": "37.95698",
+  "alpha_xx_2P": "39.57063",
+  "alpha0_3S": "1175.1081",
+  "alpha0_2P_w0.1": "57.53326",
+  "uncertainty": {
+    "alpha_zz_2P": "0.009",
+    "alpha_xx_2P": "0.009",
+    "alpha0_3S": "0.4",
+    "alpha0_2P_w0.1": "0.018"
+  },
+  "method": "All-electron nonrelativistic Coulomb Hamiltonian with a fixed Z=4 point nucleus, in atomic units. I calculated the matrix elements in C++17 and solved the variational and response systems with NumPy and SciPy. Spatial primitives were explicitly correlated Gaussians with positive definite 4 by 4 exponent matrices, multiplied by 1, a Cartesian electron coordinate, or symmetric traceless and antisymmetric Cartesian quadratics. I antisymmetrized with the spin function (alpha beta - beta alpha) alpha alpha, summing permutations with their signs and spin overlaps. The nonlinear search combined stochastic residual selection, Cholesky-coordinate L-BFGS refinement, response residual selection, radial dilation and transfer between angular sectors. The final odd P space had 12424 functions. I computed -14.56723867, -14.43006562 and -14.39896509 hartree for 2P, 3S and 3P. I solved the inhomogeneous equations at shifts 0 and +/-0.1. In the 2P calculation the S, D(xz) and axial P spaces had 7656, 8682 and 6895 functions. Their static contributions before angular recombination were 15.71714918, 16.67987550 and 22.89075073. The longitudinal response is S + 4 D/3 and the transverse response is D + axial P; I used (zz+2xx)/3 at 0.1. The Cartesian TRK sums were 4.000105 and 4.000082. For 3S I used a separate 7656-function S expansion and retained the lower odd P pole with negative sign. The raw 3S response was 1175.05062. I replaced only the first two signed pole intervals by -0.137176 and +0.031099 from the three nonrelativistic energies supplied in the statement, keeping the computed residues and the full remaining response. This gave 1175.10810. The preceding 9524-function odd P calculation gave 37.95661, 39.57093, 1175.10979 (same interval correction) and 57.53292. I checked direct solves against generalized spectral sums and finite-field energy shifts at 0.0001 and 0.00005. The uncertainties are absolute numerical estimates, not bounds. Sources: the supplied task statement and calculation brief, including the supplied energy and calibration examples. No external values, basis sets, literature or specialized atomic codes were used."
+}

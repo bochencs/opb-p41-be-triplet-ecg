@@ -1,0 +1,8 @@
+# Calculation log
+
+1. Constructed the spin-weighted permutation kernel. Replaced a symmetrized angular kinetic contraction with the ordered mixed derivative. Checked the two-electron limit (`results/calibration.txt`) and directional derivatives in all four angular sectors (`results/refine.txt`).
+2. Selected compact triplet seeds, refined the two polar roots separately, and combined them before enlarging the S and P radial spaces. Early refinement used a fixed energy shift within a short optimization cycle; subsequent cycles refreshed it at each step.
+3. Added functions by their projected energy or driven residual. At fixed initial state both field orientations increased monotonically. The separate P-root expansions still had an incomplete core dipole response, visible in the oscillator-strength sum.
+4. Transferred radial functions between sectors, varied the polar electron index, and added radial dilations. Checked the near-resonant interval against the supplied nonrelativistic difference. The final raw interval is 0.03110052845 hartree (`results/diffuse.txt`).
+5. Evaluated shifted solves, generalized spectral sums and finite fields. Direct subtraction of total energies was sensitive to conditioning, so the field calculation solves for the eigenvalue change with fixed intermediate normalization. See `Proof.md` for numerical comparisons.
+6. Validated `submission/answer.json` in format-only mode (`format_check_output.txt`). The local format check validates the submission schema only; the official intake bot evaluates the four submitted values against the hidden reference key.
